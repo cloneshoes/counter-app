@@ -1,13 +1,22 @@
+import { useState } from "react"; //import usestate hook
+
+function App(){
+  const [count, setCount] = useState(0); //state: starts count from 0
 
 
-function App() {
-return(
-  <div>
+  return (
+    <div style={{textAlign: "center", marginTop: "50px"}}>
+<h1>Counter App</h1>
+<p>You clicked {count} times</p>
 
-<h1>Hello World!</h1>
-  
-  </div>
-)
+<button onClick={() => setCount(count + 1)}>Increase</button>
+<button onClick={() => setCount(count - 1)} style={{marginLeft: "10px"}}>Decrease</button>
+
+
+<button onClick={() => setCount(0)} style={{marginLeft: "10px"}}>Reset</button>
+    </div>
+  )
 }
+
 
 export default App
